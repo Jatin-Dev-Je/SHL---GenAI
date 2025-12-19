@@ -1,0 +1,27 @@
+"""
+Configuration modules for the SHL GenAI Recommender.
+"""
+
+from .embedding_config import (
+    EMBEDDING_MODEL,
+    VECTOR_DIMENSION,
+    BATCH_SIZE,
+    FAISS_INDEX_TYPE,
+    EMBEDDINGS_DIR,
+    FAISS_INDEX_PATH,
+    EMBEDDINGS_METADATA_PATH,
+    DEFAULT_TOP_K,
+    SIMILARITY_THRESHOLD
+)
+
+__all__ = [
+    'EMBEDDING_MODEL',
+    'VECTOR_DIMENSION',
+    'BATCH_SIZE',
+    'FAISS_INDEX_TYPE',
+    'EMBEDDINGS_DIR',
+    'FAISS_INDEX_PATH',
+    'EMBEDDINGS_METADATA_PATH',
+    'DEFAULT_TOP_K',
+    'SIMILARITY_THRESHOLD'
+]
