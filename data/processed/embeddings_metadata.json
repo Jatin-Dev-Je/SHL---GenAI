@@ -1,0 +1,79 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "total_items": 3,
+  "items": [
+    {
+      "index": 0,
+      "assessment_id": "shl-001",
+      "assessment_name": "verify cognitive ability",
+      "description": "measures critical reasoning, numerical and verbal problem-solving ability",
+      "skills": [
+        "numerical reasoning",
+        "logical reasoning",
+        "verbal reasoning"
+      ],
+      "job_roles": [
+        "software engineer",
+        "data analyst",
+        "business analyst"
+      ],
+      "job_level": [
+        "entry",
+        "mid"
+      ],
+      "assessment_type": "cognitive",
+      "duration_minutes": 36,
+      "languages": "english",
+      "remote_proctored": true,
+      "adaptive": true
+    },
+    {
+      "index": 1,
+      "assessment_id": "shl-002",
+      "assessment_name": "opq personality questionnaire",
+      "description": "assesses workplace personality traits and behavioral styles",
+      "skills": [
+        "personality traits",
+        "behavioral analysis"
+      ],
+      "job_roles": [
+        "manager",
+        "team lead",
+        "hr"
+      ],
+      "job_level": [
+        "mid",
+        "senior"
+      ],
+      "assessment_type": "personality",
+      "duration_minutes": 25,
+      "languages": "english",
+      "remote_proctored": true,
+      "adaptive": false
+    },
+    {
+      "index": 2,
+      "assessment_id": "shl-003",
+      "assessment_name": "technical skills assessment",
+      "description": "evaluates core technical knowledge and applied coding ability",
+      "skills": [
+        "data structures",
+        "algorithms",
+        "problem solving"
+      ],
+      "job_roles": [
+        "software engineer"
+      ],
+      "job_level": [
+        "entry",
+        "mid"
+      ],
+      "assessment_type": "technical",
+      "duration_minutes": 60,
+      "languages": "english",
+      "remote_proctored": true,
+      "adaptive": false
+    }
+  ]
+}
