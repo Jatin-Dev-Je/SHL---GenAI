@@ -1,0 +1,5 @@
+/* Main CSS entry for Tailwind or custom styles */
+
+.input {
+	@apply w-full mb-3 p-2 border rounded;
+}
