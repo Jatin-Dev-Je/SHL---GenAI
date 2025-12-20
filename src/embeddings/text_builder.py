@@ -110,8 +110,12 @@ class TextBuilder:
         
         # 7. Duration (time-based context for filtering)
         # Included because users might search for "quick assessment" or "detailed test"
-        if duration > 0:
-            parts.append(f"Duration: {duration} minutes")
+        try:
+            duration_int = int(duration)
+        except (ValueError, TypeError):
+            duration_int = 0
+        if duration_int > 0:
+            parts.append(f"Duration: {duration_int} minutes")
         
         # Join with period + space for natural language structure
         # This helps LLM models understand section boundaries
